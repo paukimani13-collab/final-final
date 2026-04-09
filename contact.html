@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#8b5e3c">
+    <title>ASLLY CONTRACTORS LIMITED | Contact & Quotations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        
+        * { box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+        .tailwind-ready * { font-family: 'Inter', system_ui, sans-serif; }
+        .logo-font { font-family: 'Playfair Display', Georgia, serif; }
+        
+        .hero-bg-contact {
+            background-color: #8b5e3c;
+            background-image: linear-gradient(rgba(69, 26, 3, 0.75), rgba(69, 26, 3, 0.85)), url('pictures/back5.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        input:focus, textarea:focus, select:focus {
+            box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.3);
+            border-color: #facc15;
+        }
+        
+        .form-tab.active { background: #facc15; color: #8b5e3c; }
+        .form-tab:not(.active) { background: #8b5e3c; color: white; }
+    </style>
+</head>
+<body class="tailwind-ready">
+
+    <!-- NAVBAR -->
+    <nav class="bg-[#8b5e3c] text-white sticky top-0 z-50 shadow-xl">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center py-5">
+                <div class="flex items-center gap-3">
+                    <img src="pictures/logo (1).JPEG" alt="ASLLY CONTRACTORS LIMITED" class="h-12 w-auto" loading="lazy">
+                    <div>
+                        <h1 class="logo-font text-3xl tracking-tighter leading-none">
+                            <span class="text-[#facc15]">ASLLY</span> <span class="text-white">CONTRACTORS</span>
+                        </h1>
+                        <p class="text-[#facc15] text-xs -mt-1 tracking-[2px] font-medium">LIMITED</p>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                    <a href="index.html" class="hover:text-[#facc15]"><i class="fas fa-home"></i> HOME</a>
+                    <a href="about.html" class="hover:text-[#facc15]">ABOUT US</a>
+                    <a href="services.html" class="hover:text-[#facc15]">SERVICES</a>
+                    <a href="projects.html" class="hover:text-[#facc15]">PROJECTS</a>
+                    <a href="gallery.html" class="hover:text-[#facc15]">GALLERY</a>
+                    <a href="career.html" class="hover:text-[#facc15]">CAREERS</a>
+                    <a href="contact.html" class="text-[#facc15] font-semibold">CONTACT</a>
+                </div>
+
+                <button onclick="toggleMobileMenu()" class="md:hidden text-3xl text-[#facc15]"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-[#8b5e3c] border-t border-[#facc15]/20 px-6 py-6">
+            <div class="flex flex-col gap-5 text-sm font-medium">
+                <a href="index.html" class="hover:text-[#facc15]">HOME</a>
+                <a href="about.html" class="hover:text-[#facc15]">ABOUT US</a>
+                <a href="services.html" class="hover:text-[#facc15]">SERVICES</a>
+                <a href="projects.html" class="hover:text-[#facc15]">PROJECTS</a>
+                <a href="gallery.html" class="hover:text-[#facc15]">GALLERY</a>
+                <a href="career.html" class="hover:text-[#facc15]">CAREERS</a>
+                <a href="contact.html" class="text-[#facc15] font-semibold">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg-contact min-h-[50vh] flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold logo-font">Get In Touch</h1>
+            <p class="text-xl md:text-2xl lg:text-3xl text-[#facc15] mt-4">Request a Quotation or Send a Message</p>
+            <p class="text-white/80 text-lg mt-4 max-w-2xl">Tell us about your project and we'll get back to you within 24 hours</p>
+        </div>
+    </header>
+    
+    <div class="max-w-7xl mx-auto px-6 py-16">
+        
+        <!-- Form Tabs -->
+        <div class="flex justify-center mb-10">
+            <div class="inline-flex rounded-2xl overflow-hidden shadow-lg">
+                <button id="tabGeneral" onclick="showForm('general')" class="form-tab active px-8 py-4 font-semibold text-lg">Send Message</button>
+                <button id="tabQuotation" onclick="showForm('quotation')" class="form-tab px-8 py-4 font-semibold text-lg">Request Quotation</button>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-16">
+            <!-- Contact Details -->
+            <div>
+                <h3 class="text-3xl font-bold mb-8 text-[#8b5e3c]">Contact Information</h3>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <i class="fas fa-map-marker-alt text-4xl text-[#facc15]"></i>
+                        <div>
+                            <p class="font-semibold text-[#8b5e3c]">Head Office</p>
+                            <p class="text-[#8b5e3c]/70">64 Arcade, Eldoret, Kenya</p>
+                            <p class="text-[#8b5e3c]/70">P.O. Box 8606-30100</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <i class="fas fa-phone text-4xl text-[#facc15]"></i>
+                        <div>
+                            <p class="font-semibold text-[#8b5e3c]">Mobile</p>
+                            <p><a href="tel:0707840355" class="hover:text-[#facc15]">0707 840 355</a></p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <i class="fas fa-envelope text-4xl text-[#facc15]"></i>
+                        <div>
+                            <p class="font-semibold text-[#8b5e3c]">Email</p>
+                            <a href="mailto:asllycontractors19@gmail.com" class="hover:text-[#facc15]">asllycontractors19@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <i class="fab fa-whatsapp text-4xl text-[#facc15]"></i>
+                        <div>
+                            <p class="font-semibold text-[#8b5e3c]">WhatsApp</p>
+                            <a href="https://wa.me/254707840355" target="_blank" class="hover:text-[#facc15]">Chat with us on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Forms Container -->
+            <div>
+                <!-- Success Message -->
+                <div id="successMessage" class="hidden bg-green-100 border border-green-400 text-green-700 px-8 py-6 rounded-3xl mb-8 text-center">
+                    <i class="fas fa-check-circle text-4xl mb-3 block"></i>
+                    <h3 class="font-bold text-xl">Thank You!</h3>
+                    <p>Your request has been received successfully.<br>We will reply within 24 hours.</p>
+                </div>
+
+                <!-- General Message Form -->
+                <div id="generalForm" class="bg-white shadow-2xl rounded-3xl p-10">
+                    <form action="https://formsubmit.co/asllycontractors19@gmail.com" method="POST" id="generalFormEl">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_subject" value="New Contact Message - ASLLY CONTRACTORS">
+                        <input type="hidden" name="_next" value="#successMessage">
+                        <input type="hidden" name="_replyto" value="">
+                        <input type="text" name="_honey" style="display:none">
+
+                        <div class="grid grid-cols-2 gap-6">
+                            <input type="text" name="name" placeholder="Your Name *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                            <input type="email" name="email" placeholder="Email Address *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                        </div>
+                        <input type="tel" name="phone" placeholder="Phone Number" class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none">
+                        <input type="text" name="subject" placeholder="Subject *" required class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none">
+                        <textarea name="message" placeholder="Your Message *" rows="5" required class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none resize-none"></textarea>
+                        
+                        <button type="submit" id="submitBtnGeneral" class="mt-8 w-full bg-[#facc15] hover:bg-yellow-300 text-[#8b5e3c] font-semibold py-5 rounded-3xl text-lg flex items-center justify-center gap-2">
+                            <span id="btnTextGeneral">SEND MESSAGE</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Quotation Request Form (NOW FULLY VISIBLE) -->
+                <div id="quotationForm" class="bg-white shadow-2xl rounded-3xl p-10 hidden">
+                    <form action="https://formsubmit.co/asllycontractors19@gmail.com" method="POST" id="quotationFormEl">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_subject" value="NEW QUOTATION REQUEST - ASLLY CONTRACTORS">
+                        <input type="hidden" name="_next" value="#successMessage">
+                        <input type="hidden" name="_replyto" value="">
+                        <input type="text" name="_honey" style="display:none">
+
+                        <div class="grid grid-cols-2 gap-6">
+                            <input type="text" name="name" placeholder="Full Name *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                            <input type="email" name="email" placeholder="Email Address *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-6 mt-6">
+                            <input type="tel" name="phone" placeholder="Phone Number *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                            <input type="text" name="location" placeholder="Project Location *" required class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none w-full">
+                        </div>
+
+                        <select name="service_category" required class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none bg-white">
+                            <option value="" disabled selected>Select Service Category *</option>
+                            <option value="Road Construction">Road Construction</option>
+                            <option value="Building Construction">Building Construction</option>
+                            <option value="Water Works">Water Works</option>
+                            <option value="Cabro & Gabion Works">Cabro & Gabion Works</option>
+                            <option value="Electrical & Plumbing">Electrical & Plumbing</option>
+                            <option value="Gypsum & Acoustic Ceiling">Gypsum & Acoustic Ceiling</option>
+                            <option value="General Supplies">General Supplies</option>
+                            <option value="General Supplies">Supervision</option>
+                            <option value="General Supplies">consultancy</option>
+                            <option value="Other">Other (please specify below)</option>
+                        </select>
+
+                        <input type="text" name="other_service" placeholder="If Other, please specify" class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none">
+
+                        <textarea name="project_description" placeholder="Describe your project (size, scope, timeline, requirements etc.) *" rows="4" required class="w-full mt-6 border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none resize-none"></textarea>
+
+                        <div class="grid grid-cols-2 gap-6 mt-6">
+                            <input type="text" name="estimated_budget" placeholder="Estimated Budget (KSh)" class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none">
+                            <input type="text" name="timeline" placeholder="Expected Timeline (e.g. 3 months)" class="border border-[#facc15]/30 focus:border-[#facc15] rounded-2xl px-6 py-5 outline-none">
+                        </div>
+
+                        <button type="submit" id="submitBtnQuotation" class="mt-8 w-full bg-[#facc15] hover:bg-yellow-300 text-[#8b5e3c] font-semibold py-5 rounded-3xl text-lg flex items-center justify-center gap-2">
+                            <span id="btnTextQuotation">REQUEST QUOTATION</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#8b5e3c] text-white pt-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-y-12">
+            <div class="md:col-span-5">
+                <div class="flex items-center gap-3 mb-6">
+                    <img src="pictures/logo (1).JPEG" alt="ASLLY CONTRACTORS LIMITED" class="h-10 w-auto" loading="lazy" decoding="async">
+                    <h2 class="logo-font text-4xl tracking-tighter"><span class="text-[#facc15]">ASLLY</span> CONTRACTORS LIMITED</h2>
+                </div>
+                <p class="text-white/70 max-w-xs">P.O. Box 8606-30100, Eldoret & Nairobi, Kenya<br>Head Office: 64 Arcade, Eldoret</p>
+                <div class="flex gap-6 mt-10">
+                    <a href="https://www.facebook.com/share/1WsQWTyqKP/?mibextid=wwXIfr" target="_blank"><img src="pictures/facebook (1).JPEG" alt="Facebook" class="w-7 h-7 object-contain" loading="lazy" decoding="async" /></a>
+                    <a href="https://x.com/asllycontractor?s=21&t=PWVh5pCQYKpnNo3zZH9mgg" target="_blank"><img src="pictures/twitter (1).JPEG" alt="X" class="w-7 h-7 object-contain" loading="lazy" decoding="async" /></a>
+                    <a href="mailto:asllycontractors19@gmail.com"><img src="pictures/gmail (1).JPEG" alt="Gmail" class="w-7 h-7 object-contain" loading="lazy" decoding="async" /></a>
+                </div>
+                <p class="text-xs text-white/40 mt-8">© 2026 ASLLY CONTRACTORS LIMITED • All Rights Reserved</p>
+            </div>
+            <div class="md:col-span-2">
+                <h5 class="uppercase text-[#facc15] text-sm mb-4">Quick Links</h5>
+                <ul class="space-y-3 text-white/70">
+                    <li><a href="about.html" class="hover:text-white">Company Profile</a></li>
+                    <li><a href="services.html" class="hover:text-white">Our Services</a></li>
+                    <li><a href="projects.html" class="hover:text-white">Past Works</a></li>
+                    <li><a href="documents.html" class="hover:text-white">Documents</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-2">
+                <h5 class="uppercase text-[#facc15] text-sm mb-4">Contact Us</h5>
+                <div class="space-y-4">
+                    <a href="tel:0707840355" class="flex items-center gap-3 hover:text-[#facc15]"><i class="fas fa-phone"></i> 0707 840 355</a>
+                    <a href="mailto:asllycontractors19@gmail.com" class="flex items-center gap-3 hover:text-[#facc15]"><i class="fas fa-envelope"></i> asllycontractors19@gmail.com</a>
+                </div>
+            </div>
+            <div class="md:col-span-3">
+                <h5 class="uppercase text-[#facc15] text-sm mb-4">We are NCA Registered</h5>
+                <div class="flex items-center gap-8 bg-white/10 rounded-3xl p-6">
+                    <div class="text-center"><i class="fas fa-certificate text-5xl text-[#facc15]"></i><p class="text-xs mt-2">Company Reg.</p></div>
+                    <div class="text-center"><i class="fas fa-id-card text-5xl text-[#facc15]"></i><p class="text-xs mt-2">NCA1 & NCA7</p></div>
+                    <div class="text-center"><i class="fas fa-file-contract text-5xl text-[#facc15]"></i><p class="text-xs mt-2">Tax Compliant</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-white/30 py-8 border-t border-white/10 mt-12">
+            Vibrant website designed exclusively for ASLLY CONTRACTORS LIMITED • March 2026
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="whatsapp://send?phone=254707840355" class="group inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#25D366] text-white shadow-2xl hover:scale-105 transition-transform">
+            <img src="pictures/whatsapp (1).JPEG" alt="WhatsApp" class="w-8 h-8" loading="lazy" decoding="async" />
+        </a>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function showForm(type) {
+            const general = document.getElementById('generalForm');
+            const quotation = document.getElementById('quotationForm');
+            const tabGeneral = document.getElementById('tabGeneral');
+            const tabQuotation = document.getElementById('tabQuotation');
+
+            if (type === 'general') {
+                general.classList.remove('hidden');
+                quotation.classList.add('hidden');
+                tabGeneral.classList.add('active');
+                tabQuotation.classList.remove('active');
+            } else {
+                general.classList.add('hidden');
+                quotation.classList.remove('hidden');
+                tabQuotation.classList.add('active');
+                tabGeneral.classList.remove('active');
+            }
+        }
+
+        // Loading state + success handling
+        function setupForm(formId, btnId, textId) {
+            const form = document.getElementById(formId);
+            form.addEventListener('submit', () => {
+                const btnText = document.getElementById(textId);
+                btnText.innerHTML = `<i class="fas fa-spinner fa-spin"></i> SENDING...`;
+                document.getElementById(btnId).disabled = true;
+            });
+        }
+
+        setupForm('generalFormEl', 'submitBtnGeneral', 'btnTextGeneral');
+        setupForm('quotationFormEl', 'submitBtnQuotation', 'btnTextQuotation');
+
+        // Show success message if redirected
+        if (window.location.hash === '#successMessage') {
+            document.getElementById('successMessage').classList.remove('hidden');
+            window.scrollTo({ top: 400, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
